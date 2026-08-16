@@ -1,0 +1,70 @@
+# ============================================================================
+# ATLAS — Requirements
+# ============================================================================
+# Python 3.12 | Ubuntu 22.04 / Linux / WSL2
+#
+# Install order matters for GPU setups — see README for full instructions.
+# ============================================================================
+
+# ----------------------------------------------------------------------------
+# Numerical & data
+# ----------------------------------------------------------------------------
+numpy>=1.24.0,<2.0.0
+pandas>=2.1.0
+scipy>=1.12.0
+
+# ----------------------------------------------------------------------------
+# Machine learning
+# ----------------------------------------------------------------------------
+scikit-learn>=1.4.0
+
+# K-Medoids clustering (species formation in ATLAS).
+# Python >= 3.12 uses 'kmedoids'; Python <= 3.10 uses 'scikit-learn-extra'.
+kmedoids>=0.5.0; python_version >= '3.12'
+scikit-learn-extra>=0.3.0; python_version <= '3.10'
+
+# ----------------------------------------------------------------------------
+# Deep learning & embeddings
+# ----------------------------------------------------------------------------
+# PyTorch base requirement.
+# For GPU setups, install the correct CUDA wheel FIRST (example for CUDA 12.8):
+#   pip install --index-url https://download.pytorch.org/whl/cu128 torch==2.10.0
+# then run:
+#   pip install -r requirements.txt
+#
+# Keeping torch unpinned here allows a single requirements file for CPU/GPU,
+# while CUDA wheel selection remains machine/driver specific.
+torch>=2.9.0
+
+# Sentence embeddings.
+# ATLAS embeds (algorithm name + description + preprocessed code) as a single
+# text using one SentenceTransformer model. Default model is GTE
+# (Alibaba-NLP/gte-large-en-v1.5), which runs locally on CPU/GPU and requires
+# no API key. OpenAI's text-embedding-3 family (text-embedding-3-small and
+# text-embedding-3-large) is also supported as an alternative via the openai
+# client below.
+sentence-transformers>=3.0.0
+transformers>=4.40.0,<4.46.0
+
+# ----------------------------------------------------------------------------
+# LLM clients (LangChain)
+# ----------------------------------------------------------------------------
+langchain-core>=1.4.6,<2.0.0
+langchain-openai>=1.1.14,<2.0.0     # OpenAI / Azure OpenAI / Together AI (OpenAI-compatible)
+langchain-anthropic>=1.4.6,<2.0.0   # Anthropic Claude
+
+# Used directly for OpenAI embeddings (optional, if text-embedding-3-large chosen).
+openai>=2.26.0,<3.0.0
+
+# ----------------------------------------------------------------------------
+# Config, validation, utilities
+# ----------------------------------------------------------------------------
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+tqdm>=4.66.0
+
+# ----------------------------------------------------------------------------
+# Plotting (results & analysis figures)
+# ----------------------------------------------------------------------------
+matplotlib>=3.8.0
+seaborn>=0.13.0
