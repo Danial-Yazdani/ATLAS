@@ -8,6 +8,7 @@
 ![Search%20Engine](https://img.shields.io/badge/search%20engine-quality--diversity-0F766E)
 ![Checkpoint](https://img.shields.io/badge/checkpoint-resume%20supported-059669)
 ![Evaluation](https://img.shields.io/badge/evaluation-worker%20process%20limits-475569)
+[![Paper](https://img.shields.io/badge/paper-arXiv%3A2608.15546-B31B1B)](https://arxiv.org/abs/2608.15546)
 
 ATLAS (Archive-based Three-Layer Algorithm Synthesis) is an LLM-driven
 semantic-guided quality-diversity framework for full algorithm synthesis. Instead of evolving
@@ -15,6 +16,8 @@ small sub-components inside a fixed user scaffold, ATLAS generates complete,
 executable optimization algorithms end-to-end, evaluates them on benchmark
 instances, stores diverse families in an embedding-based archive, and improves
 them through a three-layer search strategy.
+
+Paper: [ATLAS: Scaffold-Free Algorithm Synthesis by LLMs via Embedding-Guided Quality-Diversity Search](https://arxiv.org/abs/2608.15546)
 
 ATLAS currently supports:
 
