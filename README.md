@@ -48,7 +48,7 @@ ATLAS currently supports:
 
 **ATLAS requires Linux or WSL2. Native Windows is not supported.**
 
-This is not just a convenience preference. It is required by the worker-process
+It is required by the worker-process
 and resource-control model used to evaluate LLM-generated code.
 
 If your main operating system is Windows, that is fine, but you should run
