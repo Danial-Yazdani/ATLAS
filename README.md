@@ -28,8 +28,13 @@ ATLAS currently supports:
 | CVRPTW | CVRP with Time Windows |
 | QAP | Quadratic Assignment Problem |
 
+## NEWS
+
+- **December 2026:** ATLAS has been accepted for publication in **IEEE Transactions on Evolutionary Computation (TEVC)**.
+
 ## Table of Contents
 
+- [NEWS](#news)
 - [Platform Requirement and Execution Model](#platform-requirement-and-execution-model)
 - [Note on Generated Code Execution](#note-on-generated-code-execution)
 - [Installation](#installation)
