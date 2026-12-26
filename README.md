@@ -30,7 +30,7 @@ ATLAS currently supports:
 
 ## NEWS
 
-- **December 2026:** ATLAS has been accepted for publication in **IEEE Transactions on Evolutionary Computation (TEVC)**.
+- **December 2026:** [ATLAS](https://arxiv.org/abs/2608.15546) has been accepted for publication in **IEEE Transactions on Evolutionary Computation (TEVC)**.
 
 ## Table of Contents
 
